@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_P3P1_AMM</string>
+    <string name="switch_">Activacion de color</string>
+
+    <string name="roj">Rojo</string>
+    <string name="verde">Verde</string>
+    <string name="azul">Azul</string>
+    </resources>
